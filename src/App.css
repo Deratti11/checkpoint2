@@ -1,0 +1,16 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.profile {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  display: inline-block;
+}
+
+.profile img {
+  width: 150px;
+  border-radius: 50%;
+}
